@@ -15,10 +15,10 @@ jobs:
 
     steps:
       - name: Checkout project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Java 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
@@ -29,12 +29,13 @@ jobs:
           gradle-version: '8.12'
 
       - name: Build Minecraft mod
+        working-directory: FAKEITZZ-UTILS
         run: gradle build --no-daemon
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: FAKEITZZ-UTILS-JAR
-          path: build/libs/*.jar
+          path: FAKEITZZ-UTILS/build/libs/*.jar
           if-no-files-found: error
           retention-days: 14

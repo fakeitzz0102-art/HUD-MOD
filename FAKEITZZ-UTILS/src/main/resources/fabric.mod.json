@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeitzz_utils",
+  "version": "${version}",
+  "name": "FAKEITZZ UTILS",
+  "description": "A minimal client-side utility mod with HUD, zoom, toggles and a custom Click GUI.",
+  "authors": ["Fakeitzz"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fakeitzz.utils.client.FakeitzzUtilsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
